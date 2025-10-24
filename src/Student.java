@@ -8,7 +8,7 @@ public class Student {
         isJunior = false;
         gender = 'F';
         name = "--";
-    }
+    } //hdffjhd
     public void info(){
         System.out.println("your age: "+age + "your gender: "+ gender + "your name: " + name +  "also " + isJunior );
     }
